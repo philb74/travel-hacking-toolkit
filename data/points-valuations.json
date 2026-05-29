@@ -26,7 +26,7 @@
         "methodology": "Most conservative and theoretically rigorous. Frames value as 'amount at which you are indifferent to holding miles versus cash,' not 'how much airfare a mile can buy.' Accounts for devaluation risk, restricted use, and foregone mile-earning on award tickets. Older data but methodology is the gold standard."
       }
     },
-    "last_updated": "2026-03-21",
+    "last_updated": "2026-05-29",
     "staleness_days": 45,
     "staleness_note": "TPG, UP, and OMAAT update monthly. VFTW updates less frequently. If last_updated is more than 45 days ago, re-fetch from source URLs and update.",
     "methodology": "Each program has a 'floor' (conservative, min across sources) and 'ceiling' (optimistic, max across sources). Default to FLOOR for decision-making. A redemption that beats the ceiling is genuinely exceptional. A redemption below the floor is objectively poor. TPG systematically overvalues; VFTW/OMAAT are more conservative and more useful for 'should I burn points on this?' decisions. See: https://viewfromthewing.com/why-the-points-guy-systematically-overstates-the-value-of-miles/"
